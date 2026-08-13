@@ -4,7 +4,7 @@ Repositorio correspondiente al Proyecto Final Obligatorio 1 (PFO1) de la materia
 
 * **Estudiante / Autora:** Sonia Candela Pereira (@SonyGahan)
 * **Perfil de GitHub enlazado:** [https://github.com/SonyGahan](https://github.com/SonyGahan)
-* **URL de despliegue en Vercel:** [AQUÍ_TU_ENLACE_DE_VERCEL]
+* **URL de despliegue en Vercel:** [Sitio Web](https://portfolio-personal-sonia-pereira.vercel.app/)
 
 ---
 
@@ -51,11 +51,11 @@ En cumplimiento con los requerimientos transversales de autoría y transparencia
 
 ---
 
-## 🚀 Guía de Despliegue en Vercel
+## 🚀 Guía de Despliegue en Vercel (General)
 1. Ingresar a [Vercel.com](https://vercel.com/) e iniciar sesión con la cuenta de GitHub.
-2. Seleccionar **"Add New Project"** e importar el repositorio público `PorfolioSonyGahan`.
+2. Seleccionar **"Add New Project"** e importar el repositorio público `PortfolioPersonalSoniaPereira`.
 3. Mantener la configuración por defecto y hacer clic en **"Deploy"**.
-4. Copiar la URL generada por Vercel e incorporarla en el presente archivo `README.md`.
+4. Copiar la URL generada por Vercel e incorporarla en el archivo `README.md`.
 
 ---
 
