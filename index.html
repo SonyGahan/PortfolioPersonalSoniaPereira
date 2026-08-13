@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="description" content="Página de porfolio laboral y profesional de Sonia Pereira">
+	<meta name="keywords" content="html5, css3, JavaScript, diseño web, desarrollo software, fullstack">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" href="img/iconosolapa.png">
+	<title>Porfolio Web | Sonia Pereira</title>
+
+	<!-- Fuentes e Iconos Externos -->
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@400;700&display=swap"
+		rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+	<!-- Estilos Propios -->
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="fondo">
+
+	<!-- Encabezado principal con barra de navegación fija y accesibilidad ARIA -->
+	<header>
+		<nav class="navbar navbar-expand-lg fixed-top navbar-custom" role="navigation"
+			aria-label="Navegación principal">
+			<div class="container-fluid">
+				<a class="navbar-brand text-white d-flex align-items-center gap-2" href="#"
+					aria-label="Ir al inicio del porfolio">
+					<i class="fas fa-code navbar-logo-icon" aria-hidden="true"></i>
+					<span class="logo-texto">SonyGahan<span class="punto-tech">.dev</span><span
+							class="cursor-terminal">_</span></span>
+				</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+					aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item"><a class="nav-link" href="#acerca">Acerca de</a></li>
+						<li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+						<li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+						<li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+						<li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li>
+						<li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+					</ul>
+					<div class="ms-3">
+						<a href="#" class="btn btn-ingresar">Ingresar</a>
+					</div>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<!-- Contenedor principal semántico <main> que agrupa todas las secciones de la landing -->
+	<main class="contenedor-principal" role="main">
+
+		<!-- Hero / Banner Slider -->
+		<section class="seccion-contenedor p-0 overflow-hidden" aria-label="Presentación principal">
+			<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<img src="img/slider/slider1.png" class="d-block w-100"
+							alt="Banner ilustrativo de tecnología y programación 1">
+					</div>
+					<div class="carousel-item">
+						<img src="img/slider/slider2.jpg" class="d-block w-100"
+							alt="Banner ilustrativo de desarrollo de software 2">
+					</div>
+					<div class="carousel-item">
+						<img src="img/slider/slider3.jpg" class="d-block w-100"
+							alt="Banner ilustrativo de espacio de trabajo digital 3">
+					</div>
+					<div class="carousel-item">
+						<img src="img/slider/slider4.jpg" class="d-block w-100"
+							alt="Banner ilustrativo de código de programación 4">
+					</div>
+					<div class="carousel-item">
+						<img src="img/slider/slider5.jpg" class="d-block w-100"
+							alt="Banner ilustrativo de innovación tecnológica 5">
+					</div>
+				</div>
+				<h1 id="tituloprincipal">Porfolio Web | Sonia Pereira</h1>
+				<div class="profile-container">
+					<img src="img/perfilchica.jpg" class="rounded-circle border border-4 profile-img"
+						alt="Fotografía de perfil profesional de Sonia Pereira">
+				</div>
+			</div>
+
+			<div class="container-xxl mt-4 px-4 pb-4">
+				<div class="informacion-personal">
+					<div class="row align-items-center">
+						<div class="col-sm-12 col-md-6 mb-4 mb-md-0">
+							<div class="presentacion-personal">
+								<p class="subtitle">Full Stack Developer - Asistente Técnico Profesional</p>
+								<p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Buenos Aires, Argentina</p>
+								<p><i class="fas fa-envelope" aria-hidden="true"></i> sonygahan@gmail.com</p>
+							</div>
+						</div>
+						<div class="col-sm-12 col-md-6">
+							<div class="logos-institucionales">
+								<div class="logo-item">
+									<img src="img/senaflogo.jpg"
+										alt="Isotipo de la Secretaría Nacional de Niñez, Adolescencia y Familia">
+									<p>Secretaría Nacional de Niñez, Adolescencia y Familia</p>
+								</div>
+								<div class="logo-item">
+									<img src="img/uba.jpg" alt="Escudo de la Universidad de Buenos Aires">
+									<p>Universidad de Buenos Aires | UBA</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Sección Acerca de -->
+		<section class="seccion-contenedor" id="acerca" aria-labelledby="titulo-acerca">
+			<div class="col-sm-12">
+				<h2 id="titulo-acerca" class="h3 p-1 mb-4 bg-primary-custom text-white">Acerca de</h2>
+			</div>
+			<div class="container">
+				<div class="row">
+					<div class="col-md-4 text-left">
+						<p>Soy Analista de Sistemas, egresada de la Facultad de Ingeniería de la UBA. Desde 2005, he
+							formado parte del equipo de Monitoreo y Seguimiento de Políticas Sociales en la Secretaría
+							Nacional de Niñez, Adolescencia y Familia, donde he consolidado una trayectoria enfocada en
+							la gestión y el análisis de datos.</p>
+						<p>Mi experiencia se ha desarrollado principalmente en el ámbito estatal, pero mi interés por la
+							tecnología me ha llevado a especializarme en el desarrollo de aplicaciones web. Con
+							formación en desarrollo Full Stack, he adquirido conocimientos en tecnologías como Java, PHP
+							y JavaScript, así como en frameworks como Angular y Spring Boot, lo que me ha permitido
+							participar en proyectos técnicos documentados en mi perfil de GitHub.</p>
+					</div>
+					<div class="col-md-4 d-flex align-items-center justify-content-center">
+						<img src="img/cards/card11.jpg" class="img-fluid rounded"
+							alt="Fotografía secundaria de perfil profesional">
+					</div>
+					<div class="col-md-4 text-left">
+						<p>Me considero una persona versátil, con facilidad para adaptarme a nuevos entornos y aprender
+							rápidamente. Disfruto del trabajo en equipo y me enfoco en contribuir de manera
+							colaborativa, buscando siempre soluciones prácticas y eficientes. Mi enfoque analítico y
+							reflexivo me ha permitido enfrentar desafíos laborales con una actitud proactiva y
+							resolutiva.</p>
+						<p>Mi compromiso con el aprendizaje continuo y mi curiosidad por la innovación son pilares
+							fundamentales en mi desarrollo profesional. Aspiro a seguir creciendo en el ámbito del
+							desarrollo de software, aportando mis conocimientos y experiencia para contribuir al éxito
+							de proyectos tecnológicos con alma, enfocados en las necesidades de los clientes.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Seccion de Experiencia Laboral-->
+		<section class="seccion-contenedor" id="experiencia" aria-labelledby="titulo-experiencia">
+			<div class="col-sm-12">
+				<h2 id="titulo-experiencia" class="h3 p-1 mb-4 bg-primary-custom text-white">Experiencia</h2>
+			</div>
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+						<article class="card h-100">
+							<img src="img/cards/card7.jpg" class="card-img-top"
+								alt="Imagen representativa de la Secretaría Nacional de Niñez, Adolescencia y Familia">
+							<div class="card-body">
+								<h3 class="card-title h5">Secretaría Nacional de Niñez, Adolescencia y Familia</h3>
+								<p><strong>Técnico Informático Profesional</strong></p>
+								<p>Abril 2005 a la actualidad</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+						<article class="card h-100">
+							<img src="img/cards/card8.jpg" class="card-img-top"
+								alt="Imagen representativa de la Dirección General de Educación Vial">
+							<div class="card-body">
+								<h3 class="card-title h5">Dirección General de Educación Vial y Licencias del Gobierno
+									de la Ciudad</h3>
+								<p><strong>Instructor Profesional</strong></p>
+								<p>Octubre 2002 a Octubre 2004</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+						<article class="card h-100">
+							<img src="img/cards/card10.jpg" class="card-img-top"
+								alt="Imagen representativa de ICONTEAM diseño web">
+							<div class="card-body">
+								<h3 class="card-title h5">ICONTEAM diseño web</h3>
+								<p><strong>Técnico Informático</strong></p>
+								<p>Agosto 2001 a Diciembre 2003</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+						<article class="card h-100">
+							<img src="img/cards/card9.jpg" class="card-img-top"
+								alt="Imagen representativa de ELSERVER SRL">
+							<div class="card-body">
+								<h3 class="card-title h5">ELSERVER SRL desarrollo web y hosting</h3>
+								<p><strong>Técnico Informático</strong></p>
+								<p>Octubre 2002 a Octubre 2004</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Sección de Educación -->
+		<section class="seccion-contenedor" id="educacion" aria-labelledby="titulo-educacion">
+			<h2 id="titulo-educacion" class="h3 p-1 mb-4 bg-primary-custom text-white">Educación</h2>
+			<div class="container">
+				<div class="row g-4">
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card1.jpg" class="card-img-top"
+								alt="Fachada de la Facultad de Ingeniería UBA">
+							<div class="card-body">
+								<h3 class="card-title h5">Formación Universitaria</h3>
+								<p><strong>Licenciatura en Sistemas</strong></p>
+								<p>Facultad de Ingeniería, UBA</p>
+								<p>Año 1998</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card5.jpg" class="card-img-top"
+								alt="Logo del Instituto de Formación Técnica Superior N° 29">
+							<div class="card-body">
+								<h3 class="card-title h5">Formación Terciaria / Técnica</h3>
+								<p><strong>Tecnicatura Superior en Desarrollo de Software</strong></p>
+								<p>Instituto de Formación Técnica Superior N° 29</p>
+								<p>Año 2025</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card2.jpg" class="card-img-top"
+								alt="Logo del Instituto Superior Mariano Moreno">
+							<div class="card-body">
+								<h3 class="card-title h5">Formación Terciaria</h3>
+								<p><strong>Analista de Sistemas</strong></p>
+								<p>Instituto Superior Mariano Moreno</p>
+								<p>Año 1995</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card3.jpg" class="card-img-top"
+								alt="Imagen representativa de título Analista Programador">
+							<div class="card-body">
+								<h3 class="card-title h5">Formación Terciaria</h3>
+								<p><strong>Analista Programador</strong></p>
+								<p>Instituto Superior Mariano Moreno</p>
+								<p>Año 1994</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card4.jpg" class="card-img-top" alt="Logo del Instituto FUCE">
+							<div class="card-body">
+								<h3 class="card-title h5">Formación Terciaria</h3>
+								<p><strong>Técnico Superior de PC y Redes</strong></p>
+								<p>Instituto FUCE</p>
+								<p>Año 2002</p>
+							</div>
+						</article>
+					</div>
+					<div class="col-sm-4 d-flex justify-content-center">
+						<article class="card w-100" style="max-width: 18rem;">
+							<img src="img/cards/card6.jpg" class="card-img-top"
+								alt="Logo del Instituto Italiano di Cultura">
+							<div class="card-body">
+								<h3 class="card-title h5">Idiomas</h3>
+								<p><strong>Italiano</strong></p>
+								<p>Instituto Italiano di Cultura. Nivel B2.</p>
+								<p>Año 2017</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Pestañas de tecnologías organizadas con Grid y accesibilidad por teclado -->
+		<section class="seccion-contenedor" id="skills" aria-labelledby="titulo-skills">
+			<div class="col-sm-12">
+				<h2 id="titulo-skills" class="h3 p-1 mb-4 bg-primary-custom text-white">Tecnologías y Herramientas</h2>
+			</div>
+			<ul class="nav nav-tabs" id="skillsTabs" role="tablist">
+				<li class="nav-item" role="presentation">
+					<button class="nav-link active" id="lenguajes-tab" data-bs-toggle="tab" data-bs-target="#lenguajes"
+						type="button" role="tab" aria-controls="lenguajes" aria-selected="true">Lenguajes</button>
+				</li>
+				<li class="nav-item" role="presentation">
+					<button class="nav-link" id="frameworks-tab" data-bs-toggle="tab" data-bs-target="#frameworks"
+						type="button" role="tab" aria-controls="frameworks" aria-selected="false">Frameworks y
+						Librerías</button>
+				</li>
+				<li class="nav-item" role="presentation">
+					<button class="nav-link" id="herramientas-tab" data-bs-toggle="tab" data-bs-target="#herramientas"
+						type="button" role="tab" aria-controls="herramientas"
+						aria-selected="false">Herramientas</button>
+				</li>
+			</ul>
+			<div class="tab-content" id="skillsTabsContent">
+				<div class="tab-pane fade show active" id="lenguajes" role="tabpanel" aria-labelledby="lenguajes-tab">
+					<div class="skills-grid">
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+								alt="Isotipo de Java" /><span>JAVA</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+								alt="Isotipo de TypeScript" /><span>TypeScript</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+								alt="Isotipo de JavaScript" /><span>JavaScript</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg"
+								alt="Isotipo de HTML5" /><span>HTML5</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg"
+								alt="Isotipo de CSS3" /><span>CSS3</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+								alt="Isotipo de PHP" /><span>PHP</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+								alt="Isotipo de C#" /><span>C Sharp</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+								alt="Isotipo de Python" /><span>Python</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg"
+								alt="Isotipo de R" /><span>R</span></div>
+					</div>
+				</div>
+				<div class="tab-pane fade" id="frameworks" role="tabpanel" aria-labelledby="frameworks-tab">
+					<div class="skills-grid">
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+								alt="Isotipo de Spring Boot" /><span>Spring Boot</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg"
+								alt="Isotipo de Angular" /><span>Angular</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
+								alt="Isotipo de Node.js" /><span>Node.js</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg"
+								alt="Isotipo de Hibernate" /><span>Hibernate</span></div>
+						<div class="skill-card"><img src="img/logocursos/thymeleaf.png"
+								alt="Isotipo de Thymeleaf" /><span>Thymeleaf</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
+								alt="Isotipo de Firebase" /><span>FireBase</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+								alt="Isotipo de Bootstrap" /><span>Bootstrap</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg"
+								alt="Isotipo de Maven" /><span>Maven</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg"
+								alt="Isotipo de NPM" /><span>NPM</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg"
+								alt="Isotipo de Swagger" /><span>Swagger</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg"
+								alt="Isotipo de Selenium" /><span>Selenium</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spss/spss-original.svg"
+								alt="Isotipo de SPSS" /><span>SPSS</span></div>
+					</div>
+				</div>
+				<div class="tab-pane fade" id="herramientas" role="tabpanel" aria-labelledby="herramientas-tab">
+					<div class="skills-grid">
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
+								alt="Isotipo de IntelliJ IDEA" /><span>IntelliJ IDEA</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg"
+								alt="Isotipo de Eclipse" /><span>Eclipse</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetbrains/jetbrains-original.svg"
+								alt="Isotipo de NetBeans" /><span>NetBeans</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
+								alt="Isotipo de MySQL" /><span>MySQL</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+								alt="Isotipo de PostgreSQL" /><span>PostGreSQL</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+								alt="Isotipo de GitHub" /><span>Github</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+								alt="Isotipo de Git" /><span>Git</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg"
+								alt="Isotipo de Visual Studio" /><span>Visual Studio</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg"
+								alt="Isotipo de Insomnia" /><span>Insomnia</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+								alt="Isotipo de VS Code" /><span>VS Code</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
+								alt="Isotipo de Postman" /><span>Postman</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg"
+								alt="Isotipo de Trello" /><span>Trello</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"
+								alt="Isotipo de Apache" /><span>Apache</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
+								alt="Isotipo de Canva" /><span>Canva</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+								alt="Isotipo de Figma" /><span>Figma</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg"
+								alt="Isotipo de Illustrator" /><span>Illustrator</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"
+								alt="Isotipo de Photoshop" /><span>Photoshop</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg"
+								alt="Isotipo de JSON" /><span>JSON</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg"
+								alt="Isotipo de Netlify" /><span>Netlify</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
+								alt="Isotipo de Oracle" /><span>Oracle</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg"
+								alt="Isotipo de RStudio" /><span>R Studio</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+								alt="Isotipo de SQLite" /><span>SQLite</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg"
+								alt="Isotipo de Tomcat" /><span>TomCat</span></div>
+						<div class="skill-card"><img
+								src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
+								alt="Isotipo de Vercel" /><span>Vercel</span></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Sección deLicencias y Cursos -->
+		<section class="seccion-contenedor" id="cursos" aria-labelledby="titulo-cursos">
+			<div class="col-sm-12">
+				<h2 id="titulo-cursos" class="h3 p-1 mb-4 bg-primary-custom text-white">Licencias y Cursos</h2>
+			</div>
+			<ul class="nav nav-tabs" id="cursosTabs" role="tablist">
+				<li class="nav-item" role="presentation">
+					<button class="nav-link active" id="desarrollo-web-tab" data-bs-toggle="tab"
+						data-bs-target="#desarrollo-web" type="button" role="tab" aria-controls="desarrollo-web"
+						aria-selected="true">Desarrollo Web</button>
+				</li>
+				<li class="nav-item" role="presentation">
+					<button class="nav-link" id="ia-tab" data-bs-toggle="tab" data-bs-target="#ia" type="button"
+						role="tab" aria-controls="ia" aria-selected="false">Inteligencia Artificial</button>
+				</li>
+				<li class="nav-item" role="presentation">
+					<button class="nav-link" id="idiomas-tab" data-bs-toggle="tab" data-bs-target="#idiomas"
+						type="button" role="tab" aria-controls="idiomas" aria-selected="false">Idiomas</button>
+				</li>
+				<li class="nav-item" role="presentation">
+					<button class="nav-link" id="otros-tab" data-bs-toggle="tab" data-bs-target="#otros" type="button"
+						role="tab" aria-controls="otros" aria-selected="false">Otros</button>
+				</li>
+			</ul>
+			<div class="tab-content" id="cursosTabsContent">
+				<div class="tab-pane fade show active" id="desarrollo-web" role="tabpanel"
+					aria-labelledby="desarrollo-web-tab">
+					<div class="cursos-grid">
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/Tecno3F.PNG" alt="Logo Tecno 3F"></div>
+							<div class="curso-info">
+								<h3 class="h5">Programación en PHP con MySQL</h3>
+								<p><strong>Institución:</strong> Tecno 3F</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW1"
+									aria-expanded="false" aria-controls="detallesCursoDW1">Ver más</button>
+								<div id="detallesCursoDW1" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jun. 2025</p>
+									<p><strong>Descripción:</strong> Curso de PHP con MySQL.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Java y Spring Framework</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW2"
+									aria-expanded="false" aria-controls="detallesCursoDW2">Ver más</button>
+								<div id="detallesCursoDW2" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ene. 2025</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo web con JAVA y
+										SpringBoot Framework.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Java Orientado a Objetos</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW3"
+									aria-expanded="false" aria-controls="detallesCursoDW3">Ver más</button>
+								<div id="detallesCursoDW3" class="collapse mt-2">
+									<p><strong>Expedición:</strong> dic. 2024</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo orientado a
+										Objetos.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/codoacodologo.jpeg"
+									alt="Logo Codo a Codo 4.0"></div>
+							<div class="curso-info">
+								<h3 class="h5">Codo a Codo 4.0 - Full Stack PHP</h3>
+								<p><strong>Institución:</strong> Agencia de Habilidades para el Futuro</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW4"
+									aria-expanded="false" aria-controls="detallesCursoDW4">Ver más</button>
+								<div id="detallesCursoDW4" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jul. 2024</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo web con PHP.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Programación con JavaScript</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW5"
+									aria-expanded="false" aria-controls="detallesCursoDW5">Ver más</button>
+								<div id="detallesCursoDW5" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jun. 2024</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo web con JS.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/codoacodologo.jpeg"
+									alt="Logo Codo a Codo 4.0"></div>
+							<div class="curso-info">
+								<h3 class="h5">Codo a Codo 4.0 - Desarrollo Web (JavaScript/NodeJS)</h3>
+								<p><strong>Institución:</strong> Agencia de Habilidades para el Futuro</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW6"
+									aria-expanded="false" aria-controls="detallesCursoDW6">Ver más</button>
+								<div id="detallesCursoDW6" class="collapse mt-2">
+									<p><strong>Expedición:</strong> may. 2024</p>
+									<p><strong>Descripción:</strong> Desarrollo web Fullstack con JS/NodeJS.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/itpatagonia_logo.jpeg"
+									alt="Logo IT Patagonia"></div>
+							<div class="curso-info">
+								<h3 class="h5">IT Patagonia - Bootcamp JAVA</h3>
+								<p><strong>Institución:</strong> IT Patagonia - Codeki</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW7"
+									aria-expanded="false" aria-controls="detallesCursoDW7">Ver más</button>
+								<div id="detallesCursoDW7" class="collapse mt-2">
+									<p><strong>Expedición:</strong> may. 2024</p>
+									<p><strong>Descripción:</strong> Bootcamp avanzado sobre desarrollo BackEnd con
+										JAVA.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/utnlogo.jpeg" alt="Logo UTN"></div>
+							<div class="curso-info">
+								<h3 class="h5">Desarrollador JAVA intermedio</h3>
+								<p><strong>Institución:</strong> Universidad Tecnológica Nacional</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW8"
+									aria-expanded="false" aria-controls="detallesCursoDW8">Ver más</button>
+								<div id="detallesCursoDW8" class="collapse mt-2">
+									<p><strong>Expedición:</strong> nov. 2023</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo BackEnd con JAVA.
+									</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/unnelogo.jpeg" alt="Logo UNNE"></div>
+							<div class="curso-info">
+								<h3 class="h5">Programador Diseño Dinamico FrontEnd</h3>
+								<p><strong>Institución:</strong> Universidad Nacional del Nordeste</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoDW9"
+									aria-expanded="false" aria-controls="detallesCursoDW9">Ver más</button>
+								<div id="detallesCursoDW9" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ago. 2023</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo web FrontEnd con
+										Angular.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/itmasterlogo.jpeg" alt="Logo IT Masters">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Programador Web Full Stack</h3>
+								<p><strong>Institución:</strong> IT Masters (Charles Sturt University)</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW10" aria-expanded="false"
+									aria-controls="detallesCursoDW10">Ver más</button>
+								<div id="detallesCursoDW10" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ago. 2023</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre desarrollo web con JS/React.
+									</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/codoacodologo.jpeg"
+									alt="Logo Codo a Codo 4.0"></div>
+							<div class="curso-info">
+								<h3 class="h5">Codo a Codo 4.0 - Full Stack Java</h3>
+								<p><strong>Institución:</strong> Agencia de Habilidades para el Futuro</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW11" aria-expanded="false"
+									aria-controls="detallesCursoDW11">Ver más</button>
+								<div id="detallesCursoDW11" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jul. 2023</p>
+									<p><strong>Descripción:</strong> Curso avanzado Fullstack con JS/JAVA.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/unnelogo.jpeg" alt="Logo UNNE"></div>
+							<div class="curso-info">
+								<h3 class="h5">Programador Diseño Estatico FrontEnd</h3>
+								<p><strong>Institución:</strong> Universidad Nacional del Nordeste</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW12" aria-expanded="false"
+									aria-controls="detallesCursoDW12">Ver más</button>
+								<div id="detallesCursoDW12" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jul. 2023</p>
+									<p><strong>Descripción:</strong> Desarrollo web con HTML, CSS, JS.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/utnlogo.jpeg" alt="Logo UTN"></div>
+							<div class="curso-info">
+								<h3 class="h5">Desarrollador Java Programación / Testing</h3>
+								<p><strong>Institución:</strong> Universidad Tecnológica Nacional</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW13" aria-expanded="false"
+									aria-controls="detallesCursoDW13">Ver más</button>
+								<div id="detallesCursoDW13" class="collapse mt-2">
+									<p><strong>Expedición:</strong> abr. 2023</p>
+									<p><strong>Descripción:</strong> Trayecto formativo de programación JAVA y Testing.
+									</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/logointi.jpeg" alt="Logo INTI"></div>
+							<div class="curso-info">
+								<h3 class="h5">#YoProgramo, Full Stack Junior</h3>
+								<p><strong>Institución:</strong> INTI</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW14" aria-expanded="false"
+									aria-controls="detallesCursoDW14">Ver más</button>
+								<div id="detallesCursoDW14" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ago. 2022</p>
+									<p><strong>Descripción:</strong> Desarrollo Fullstack con ANGULAR/MySQL/SPRINGBOOT.
+									</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/mumukilogo.jpeg" alt="Logo Mumuki"></div>
+							<div class="curso-info">
+								<h3 class="h5"># Se Programar Argentina Programa</h3>
+								<p><strong>Institución:</strong> INTI</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse"
+									data-bs-target="#detallesCursoDW15" aria-expanded="false"
+									aria-controls="detallesCursoDW15">Ver más</button>
+								<div id="detallesCursoDW15" class="collapse mt-2">
+									<p><strong>Expedición:</strong> oct. 2021</p>
+									<p><strong>Descripción:</strong> Curso de programación con MUMUKI/JS/RUBY.</p>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="tab-pane fade" id="ia" role="tabpanel" aria-labelledby="ia-tab">
+					<div class="cursos-grid">
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/Tecno3F.PNG" alt="Logo Tecno 3F"></div>
+							<div class="curso-info">
+								<h3 class="h5">Inteligencia Artificial con N8N</h3>
+								<p><strong>Institución:</strong> Tecno 3F</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoIA1"
+									aria-expanded="false" aria-controls="detallesCursoIA1">Ver más</button>
+								<div id="detallesCursoIA1" class="collapse mt-2">
+									<p><strong>Expedición:</strong> nov. 2025</p>
+									<p><strong>Descripción:</strong> Curso de Inteligencia Artificial con N8N.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">IA Generativa</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoIA2"
+									aria-expanded="false" aria-controls="detallesCursoIA2">Ver más</button>
+								<div id="detallesCursoIA2" class="collapse mt-2">
+									<p><strong>Expedición:</strong> abr. 2025</p>
+									<p><strong>Descripción:</strong> Curso avanzado sobre IA generativa.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Inteligencia Artificial y Java</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoIA3"
+									aria-expanded="false" aria-controls="detallesCursoIA3">Ver más</button>
+								<div id="detallesCursoIA3" class="collapse mt-2">
+									<p><strong>Expedición:</strong> dic. 2024</p>
+									<p><strong>Descripción:</strong> Implementación de IA en desarrollos con JAVA.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/ialablogo.jpeg" alt="Logo UBA IALAB"></div>
+							<div class="curso-info">
+								<h3 class="h5">Data Science y Programación IA</h3>
+								<p><strong>Institución:</strong> UBA IALAB</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoIA4"
+									aria-expanded="false" aria-controls="detallesCursoIA4">Ver más</button>
+								<div id="detallesCursoIA4" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ago. 2023</p>
+									<p><strong>Descripción:</strong> Implementación de IA en análisis de datos con
+										Python.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/secretariaecodelconocimiento.jpeg"
+									alt="Logo Secretaría de Economía del Conocimiento"></div>
+							<div class="curso-info">
+								<h3 class="h5">Data Science y Programación IA</h3>
+								<p><strong>Institución:</strong> Secretaría de Economía del Conocimiento</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoIA5"
+									aria-expanded="false" aria-controls="detallesCursoIA5">Ver más</button>
+								<div id="detallesCursoIA5" class="collapse mt-2">
+									<p><strong>Expedición:</strong> feb. 2023</p>
+									<p><strong>Descripción:</strong> Deep Learning and Data Analytics.</p>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="tab-pane fade" id="idiomas" role="tabpanel" aria-labelledby="idiomas-tab">
+					<div class="cursos-grid">
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/cuilogo.jpeg" alt="Logo CUI"></div>
+							<div class="curso-info">
+								<h3 class="h5">Inglés Técnico</h3>
+								<p><strong>Institución:</strong> Centro Universitario de Idiomas (CUI)</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoID1"
+									aria-expanded="false" aria-controls="detallesCursoID1">Ver más</button>
+								<div id="detallesCursoID1" class="collapse mt-2">
+									<p><strong>Expedición:</strong> ago. 2023</p>
+									<p><strong>Descripción:</strong> Inglés Técnico para Desarrolladores de Software.
+									</p>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="tab-pane fade" id="otros" role="tabpanel" aria-labelledby="otros-tab">
+					<div class="cursos-grid">
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/Tecno3F.PNG" alt="Logo Tecno 3F"></div>
+							<div class="curso-info">
+								<h3 class="h5">Introducción a la CIBERSEGURIDAD</h3>
+								<p><strong>Institución:</strong> Tecno 3F</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT1"
+									aria-expanded="false" aria-controls="detallesCursoOT1">Ver más</button>
+								<div id="detallesCursoOT1" class="collapse mt-2">
+									<p><strong>Expedición:</strong> nov. 2025</p>
+									<p><strong>Descripción:</strong> Curso de Introducción a la Ciberseguridad.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Oracle Cloud Infrastructure</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT2"
+									aria-expanded="false" aria-controls="detallesCursoOT2">Ver más</button>
+								<div id="detallesCursoOT2" class="collapse mt-2">
+									<p><strong>Expedición:</strong> abr. 2025</p>
+									<p><strong>Descripción:</strong> Implementación de una aplicación en la nube e
+										infraestructura como código.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">SQL con MySQL Server de Oracle</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT3"
+									aria-expanded="false" aria-controls="detallesCursoOT3">Ver más</button>
+								<div id="detallesCursoOT3" class="collapse mt-2">
+									<p><strong>Expedición:</strong> abr. 2025</p>
+									<p><strong>Descripción:</strong> Formación: SQL con MySQL.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Emprendimiento, Agilidad y Protagonismo Profesional</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT4"
+									aria-expanded="false" aria-controls="detallesCursoOT4">Ver más</button>
+								<div id="detallesCursoOT4" class="collapse mt-2">
+									<p><strong>Expedición:</strong> sept. 2024</p>
+									<p><strong>Descripción:</strong> Desarrollo de habilidades profesionales.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/aluralogo.jpeg" alt="Logo ONE Alura Latam">
+							</div>
+							<div class="curso-info">
+								<h3 class="h5">Desarrollo Personal</h3>
+								<p><strong>Institución:</strong> ONE Alura Latam</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT5"
+									aria-expanded="false" aria-controls="detallesCursoOT5">Ver más</button>
+								<div id="detallesCursoOT5" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jun. 2024</p>
+									<p><strong>Descripción:</strong> Curso de Habilidades Blandas.</p>
+								</div>
+							</div>
+						</article>
+						<article class="curso-card">
+							<div class="curso-logo"><img src="img/logocursos/Tecno3F.PNG" alt="Logo Tecno 3F"></div>
+							<div class="curso-info">
+								<h3 class="h5">Administración de Bases de Datos</h3>
+								<p><strong>Institución:</strong> Tecno 3F</p>
+								<button class="btn-ver-mas" data-bs-toggle="collapse" data-bs-target="#detallesCursoOT6"
+									aria-expanded="false" aria-controls="detallesCursoOT6">Ver más</button>
+								<div id="detallesCursoOT6" class="collapse mt-2">
+									<p><strong>Expedición:</strong> jun. 2024</p>
+									<p><strong>Descripción:</strong> Curso de MySQL.</p>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Sección de contacto con formulario semántico y feedback dinámico -->
+		<section class="seccion-contenedor" id="contacto" aria-labelledby="titulo-contacto">
+			<div class="col-sm-12">
+				<h2 id="titulo-contacto" class="h3 p-1 mb-4 bg-primary-custom text-white">Contacto</h2>
+			</div>
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-md-8">
+						<p class="text-center mb-4">¿Tenés alguna propuesta o consulta? Podés enviarme un mensaje a
+							través del siguiente formulario o conectarte directamente por correo.</p>
+
+						<!-- Mensaje de Confirmación (Oculto inicialmente) -->
+						<div id="mensajeExito" class="alert alert-success d-none text-center fade show" role="alert">
+							<i class="fas fa-check-circle me-2"></i><strong>¡Mensaje enviado con éxito!</strong> Gracias
+							por contactarme, te responderé a la brevedad.
+						</div>
+
+						<!-- Formulario de Contacto -->
+						<form id="formContacto" action="https://formspree.io/f/xbjnqpyz" method="POST" novalidate>
+							<div class="mb-3">
+								<label for="nombreContacto" class="form-label fw-bold">Nombre y Apellido <span
+										class="text-danger">*</span></label>
+								<input type="text" class="form-control" id="nombreContacto" name="nombre"
+									placeholder="Ej: María Pérez" required aria-required="true">
+							</div>
+							<div class="mb-3">
+								<label for="emailContacto" class="form-label fw-bold">Correo Electrónico <span
+										class="text-danger">*</span></label>
+								<input type="email" class="form-control" id="emailContacto" name="email"
+									placeholder="nombre@ejemplo.com" required aria-required="true">
+							</div>
+							<div class="mb-3">
+								<label for="asuntoContacto" class="form-label fw-bold">Asunto</label>
+								<input type="text" class="form-control" id="asuntoContacto" name="asunto"
+									placeholder="Motivo de contacto">
+							</div>
+							<div class="mb-3">
+								<label for="mensajeContacto" class="form-label fw-bold">Mensaje <span
+										class="text-danger">*</span></label>
+								<textarea class="form-control" id="mensajeContacto" name="mensaje" rows="4"
+									placeholder="Escribe tu mensaje aquí..." required aria-required="true"></textarea>
+							</div>
+							<div class="text-end">
+								<button type="submit" id="btnEnviar" class="btn btn-ingresar px-4 py-2">Enviar
+									Mensaje</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<!-- Footer -->
+	<footer id="fondopie" role="contentinfo">
+		<div class="barrapie">
+			<div class="row align-items-center py-4">
+				<div class="col-md-6 text-center text-md-start mb-4 mb-md-0">
+					<p class="h5 footer-brand mb-1">Sonia Pereira</p>
+					<p class="footer-tagline mb-0">Analista de Sistemas & Full Stack Developer</p>
+				</div>
+				<div class="col-md-6 text-center text-md-end">
+					<ul class="social-compact">
+						<li><a href="mailto:sonygahan@gmail.com" title="Correo electrónico"
+								aria-label="Enviar correo a Sonia Pereira"><i class="fas fa-envelope"
+									aria-hidden="true"></i></a></li>
+						<li><a href="https://github.com/SonyGahan" target="_blank" rel="noopener noreferrer"
+								title="Perfil de GitHub"
+								aria-label="Visitar el perfil público de GitHub de Sonia Pereira"><i
+									class="fab fa-github" aria-hidden="true"></i></a></li>
+					</ul>
+				</div>
+			</div>
+			<hr class="footer-divider">
+			<div class="row">
+				<div class="col-12 text-center">
+					<small class="copyright">&copy; 2026 - Diseñado y desarrollado con ♥ por
+						<strong>@sonygahan</strong></small>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Scripts de Bootstrap y lógica personalizada -->
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script>
+	<script src="js/scripts.js"></script>
+</body>
+
+</html>
