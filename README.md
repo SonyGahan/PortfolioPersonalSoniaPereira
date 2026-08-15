@@ -45,9 +45,9 @@ En cumplimiento con los requerimientos transversales de autoría y transparencia
 3. **Experiencia Previa:**
    * Contaba con experiencia previa interactuando con modelos de lenguaje generativo para apoyo pedagógico y resolución de errores sintácticos en proyectos del ámbito académico.
 4. **Criterio propio, revisión y adaptación:**
-   * Todo el código sugerido por la IA fue auditado línea por línea. Se adaptaron manualmente las clases CSS, la paleta de colores del archivo `style.css`, la jerarquía de los encabezados (`h1`-`h3`) y la lógica de alineación Flexbox para preservar la identidad estética preexistente del porfolio.
+   * Todo el código sugerido por la IA fue auditado línea por línea, en algunos casos se incorporaron o tuvieron en cuenta las sugerencias de mejoras. Se adaptaron manualmente las clases CSS, la paleta de colores del archivo `style.css`, la jerarquía de los encabezados (`h1`-`h3`) y la lógica de alineación Flexbox para preservar la identidad estética preexistente del porfolio.
 5. **Procesamiento de Imágenes:**
-   * Se utilizaron imágenes de archivo personal (fotografía de perfil) editadas con Photoshop, logotipos oficiales institucionales de dominio público y banners genéricos ajustados mediante edición visual para optimizar su peso y proporción en el carrusel.
+   * Se utilizaron imágenes de archivo personal (fotografía de perfil y fotografias de las secciones) editadas con Photoshop, logotipos oficiales institucionales de dominio público y banners genéricos ajustados mediante edición visual para optimizar su peso y proporción en el carrusel.
 
 ---
 
